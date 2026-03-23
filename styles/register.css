@@ -1,0 +1,106 @@
+    /* 基本样式 */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        .register-section {
+            padding: 2rem 0;
+        }
+        .form-container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+        .register-card {
+            background: var(--card-bg);
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+        }
+        .register-title {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--accent-color);
+            margin-bottom: 1.5rem;
+        }
+        .alert-error{
+            color: red;
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--accent-color);
+            font-size: 1rem;
+            font-weight: bold;
+        }
+        .form-control {
+            width: 100%;
+            padding: 0.8rem;
+            background: rgba(0, 0, 0, 0.1);
+            border: 1px solid var(--secondary-color);
+            border-radius: var(--border-radius);
+            color: var(--text-color);
+            font-size: 1rem;
+        }
+        .form-control:focus {
+            border-color: var(--accent-color);
+            outline: none;
+        }
+        .btn-submit {
+            width: 100%;
+            padding: 0.8rem;
+            background: var(--accent-color);
+            color: var(--primary-color);
+            border: none;
+            border-radius: var(--border-radius);
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        .btn-submit:hover {
+            background: var(--accent-glow);
+        }
+        .form-links {
+            text-align: center;
+            margin-top: 1rem;
+        }
+        .form-links a {
+            color: var(--accent-color);
+            text-decoration: underline;
+        }
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .register-title {
+                font-size: 1.8rem;
+            }
+            .form-container {
+                padding: 0.5rem;
+            }
+            .register-card {
+                padding: 1.5rem;
+            }
+        }
+        @media (max-width: 480px) {
+            .register-title {
+                font-size: 1.5rem;
+            }
+            .form-control {
+                padding: 0.6rem;
+            }
+            .btn-submit {
+                padding: 0.6rem;
+            }
+        }

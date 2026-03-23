@@ -1,0 +1,229 @@
+      .page-header {
+            background-image: url('../images/jihuang/BJ/v2-43a066ffb22590dda0fea3451157db1d_1440w.webp');
+        }
+        
+        .forum-container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 1rem;
+            
+        }
+        
+        .forum-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .forum-categories {
+            flex: 1;
+            min-width: 250px;
+            background-color: rgba(26, 22, 19, 0.9);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--secondary-color);
+        }
+        
+        .forum-actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+        
+        .category-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+        
+        .category-list li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .category-list a {
+            display: block;
+            padding: 0.8rem 1rem;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            color: var(--text-color);
+            border: 1px solid transparent;
+        }
+        
+        .category-list a:hover {
+            background-color: rgba(125, 90, 57, 0.3);
+            text-decoration: none;
+            transform: translateX(5px);
+            border-color: var(--secondary-color);
+        }
+        
+        .category-list a.active {
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            font-weight: bold;
+            border-left: 4px solid var(--accent-color);
+        }
+        
+        .posts-list {
+            margin-top: 2rem;
+        }
+        
+        .post-item {
+            background-color: rgba(26, 22, 19, 0.9);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--secondary-color);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .post-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background-color: var(--secondary-color);
+            transition: background-color 0.3s ease;
+        }
+        
+        .post-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            border-color: var(--accent-color);
+        }
+        
+        .post-item:hover::before {
+            background-color: var(--accent-color);
+        }
+        
+        .post-info {
+            flex: 1;
+            padding-left: 1rem;
+        }
+        
+        .post-title {
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            color: var(--accent-color);
+        }
+        
+        .post-title a {
+            color: inherit;
+            transition: all 0.3s ease;
+        }
+        
+        .post-title a:hover {
+            color: #fff;
+            text-decoration: none;
+        }
+        
+        .post-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.9rem;
+            color: #aaa;
+            margin-bottom: 0.5rem;
+        }
+        
+        .post-category {
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+        
+        .post-stats {
+            display: flex;
+            gap: 2rem;
+            padding-left: 1rem;
+            border-left: 1px solid rgba(125, 90, 57, 0.3);
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-value {
+            display: block;
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+        
+        .stat-label {
+            font-size: 0.8rem;
+            color: #aaa;
+        }
+        
+        .no-posts {
+            text-align: center;
+            padding: 4rem 2rem;
+            background-color: rgba(26, 22, 19, 0.9);
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--secondary-color);
+        }
+        
+        .no-posts p {
+            margin-bottom: 1.5rem;
+            color: #aaa;
+            font-size: 1.1rem;
+        }
+        
+        .btn-new-post {
+            background-color: var(--accent-color);
+            padding: 0.8rem 1.5rem;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-new-post:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+        }
+        
+        .btn-new-post::before {
+            content: '+';
+            font-size: 1.4rem;
+            line-height: 1;
+        }
+        
+        @media screen and (max-width: 768px) {
+            .forum-header {
+                flex-direction: column;
+            }
+            
+            .forum-categories, .forum-actions {
+                width: 100%;
+            }
+            
+            .post-item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .post-stats {
+                margin-top: 1.5rem;
+                border-left: none;
+                border-top: 1px solid rgba(125, 90, 57, 0.3);
+                padding-left: 0;
+                padding-top: 1rem;
+                width: 100%;
+                justify-content: space-around;
+            }
+        }

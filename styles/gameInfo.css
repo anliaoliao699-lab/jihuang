@@ -1,0 +1,283 @@
+    .game-story {
+            padding: 4rem 0;
+            position: relative;
+        }
+        
+        .story-content {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            background-color: rgba(26, 22, 19, 0.8);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+            border: 1px solid var(--secondary-color);
+            transition: all 0.3s ease;
+        }
+        
+        .story-content:hover {
+            border-color: var(--accent-color);
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5);
+        }
+        
+        .story-img {
+            width: 300px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            transition: transform 0.5s ease;
+        }
+        
+        .story-content:hover .story-img {
+            transform: scale(1.05) rotate(-2deg);
+        }
+        
+        .story-text {
+            flex: 1;
+        }
+        
+        .story-text p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+        
+        .mechanics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .mechanics-card {
+            background-color: rgba(26, 22, 19, 0.8);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--secondary-color);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .mechanics-card::before {
+            content: '';
+            position: absolute;
+            top: -100%;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, transparent 0%, rgba(232, 181, 58, 0.1) 100%);
+            transition: all 0.6s ease;
+            z-index: -1;
+        }
+        
+        .mechanics-card:hover::before {
+            top: 0;
+        }
+        
+        .mechanics-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5);
+            border-color: var(--accent-color);
+        }
+        
+        .mechanics-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: block;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .mechanics-card:hover .mechanics-icon {
+            transform: scale(1.2);
+        }
+        
+        .mechanics-card h3 {
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+            transition: all 0.3s ease;
+        }
+        
+        .mechanics-card:hover h3 {
+            color: #fff;
+            text-shadow: 0 0 10px var(--accent-color);
+        }
+        
+        .tips-accordion {
+            margin-top: 2rem;
+        }
+        
+        .tip-item {
+            background-color: rgba(26, 22, 19, 0.8);
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            border: 1px solid var(--secondary-color);
+            transition: all 0.3s ease;
+        }
+        
+        .tip-item:hover {
+            border-color: var(--accent-color);
+        }
+        
+        .tip-header {
+            padding: 1rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            background-color: rgba(42, 32, 26, 0.9);
+            transition: background-color 0.3s ease;
+        }
+        
+        .tip-header:hover {
+            background-color: rgba(125, 90, 57, 0.3);
+        }
+        
+        .tip-header h3 {
+            margin: 0;
+            font-size: 1.2rem;
+        }
+        
+        .tip-toggle {
+            font-size: 1.5rem;
+            color: var(--accent-color);
+            transition: transform 0.3s ease;
+        }
+        
+        .tip-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease;
+            padding: 0 1.5rem;
+        }
+        
+        .tip-content.active {
+            max-height: 500px;
+            padding: 1.5rem;
+        }
+        
+        .tip-header.active .tip-toggle {
+            transform: rotate(45deg);
+        }
+        
+        .updates-container {
+            margin-top: 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .update-item {
+            background-color: rgba(26, 22, 19, 0.8);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--secondary-color);
+            transition: all 0.3s ease;
+        }
+        
+        .update-item:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+        }
+        
+        .update-date {
+            color: #999;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        .game-mechanics {
+            position: relative;
+            padding: 4rem 0;
+        }
+        
+        .game-mechanics::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('../images/jihuang/游戏截图/584_2017080331153687.jpg');
+            background-attachment: fixed;
+            background-position: center;
+            background-size: cover;
+            opacity: 0.6;
+            z-index: -1;
+        }
+        
+        .survival-tips {
+            position: relative;
+            padding: 4rem 0;
+        }
+        
+        .survival-tips::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('../images/jihuang/游戏截图/584_2017080331144243.jpg');
+            background-attachment: fixed;
+            background-position: center;
+            background-size: cover;
+            opacity: 0.5;
+            z-index: -1;
+        }
+        
+        .game-updates {
+            position: relative;
+            padding: 4rem 0;
+        }
+        
+        .game-updates::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('../images/jihuang/BJ/v2-6ad5fbf724c03eb871e9cd08ac2b23a2_1440w.webp');
+            background-attachment: fixed;
+            background-position: center;
+            background-size: cover;
+            opacity: 0.6;
+            z-index: -1;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: var(--accent-color);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            animation: textGlow 2s infinite alternate;
+        }
+        
+        @media screen and (max-width: 768px) {
+            .story-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .story-img {
+                width: 100%;
+                max-width: 300px;
+                margin: 0 auto;
+            }
+        }

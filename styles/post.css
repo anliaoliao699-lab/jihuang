@@ -1,0 +1,354 @@
+     .page-header {
+            background-image: url('../images/jihuang/BJ/v2-9fb94288de95b9219e04735f85056a6a_1440w.webp');
+            background-position: center;
+            background-size: cover;
+            padding: 3rem 1rem;
+            margin-bottom: 2rem;
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+        }
+        
+        .page-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 1;
+        }
+        
+        .page-header .container {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .post-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        .back-link {
+            margin-bottom: 2rem;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            padding: 0.8rem 1.2rem;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        
+        .back-button:hover {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            transform: translateX(-5px);
+            text-decoration: none;
+        }
+        
+        .back-button::before {
+            content: '←';
+            font-size: 1.2rem;
+        }
+        
+        .post-header {
+            background-color: rgba(26, 22, 19, 0.9);
+            padding: 2rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+            border: 1px solid var(--secondary-color);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .post-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('../images/jihuang/BJ/v2-49071ea5c99fae107c7e66d2385c8d94_1440w.webp');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.1;
+            z-index: 0;
+        }
+        
+        .post-header-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .post-title {
+            font-size: 2.2rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            line-height: 1.3;
+        }
+        
+        .post-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #aaa;
+            font-size: 0.95rem;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(125, 90, 57, 0.3);
+        }
+        
+        .post-author {
+            margin-right: 1rem;
+            color: var(--text-color);
+            font-weight: bold;
+        }
+        
+        .post-date {
+            color: #aaa;
+        }
+        
+        .post-views {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-color);
+        }
+        
+        .post-views::before {
+            content: '👁️';
+            font-size: 1.1rem;
+        }
+        
+        .category-badge {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-left: 1rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            user-select: none;
+        }
+        
+        .category-badge:hover {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+        }
+        
+        .post-content {
+            background-color: rgba(26, 22, 19, 0.9);
+            padding: 2.5rem;
+            border-radius: 12px;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+            border: 1px solid var(--secondary-color);
+            font-size: 1.05rem;
+        }
+        
+        .comments-section {
+            margin-top: 4rem;
+            position: relative;
+        }
+        
+        .comments-section::before {
+            content: '';
+            position: absolute;
+            top: -2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background-color: var(--secondary-color);
+            border-radius: 3px;
+        }
+        
+        .comments-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+        
+        .comments-header h2 {
+            color: var(--accent-color);
+            font-size: 1.8rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+        
+        .comments-header h2::before {
+            content: '💬';
+            font-size: 1.5rem;
+        }
+        
+        .comments-count {
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            padding: 0.2rem 0.6rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .comments-list {
+            margin-bottom: 3rem;
+        }
+        
+        .comment-item {
+            background-color: rgba(26, 22, 19, 0.9);
+            padding: 1.8rem;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--secondary-color);
+            transition: transform 0.3s ease;
+            position: relative;
+        }
+        
+        .comment-item:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+        
+        .comment-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(125, 90, 57, 0.3);
+        }
+        
+        .comment-author {
+            font-weight: bold;
+            color: var(--accent-color);
+            font-size: 1.1rem;
+        }
+        
+        .comment-date {
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        .comment-content {
+            line-height: 1.7;
+            color: var(--text-color);
+        }
+        
+        .comment-form {
+            background-color: rgba(26, 22, 19, 0.9);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+            border: 1px solid var(--secondary-color);
+        }
+        
+        .comment-form h3 {
+            color: var(--accent-color);
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+        
+        .comment-form h3::before {
+            content: '✏️';
+            font-size: 1.3rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.8rem;
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+        
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        .btn-comment {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            padding: 0.8rem 1.5rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .btn-comment:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+            text-decoration: none;
+        }
+        
+        .btn-comment::after {
+            content: '→';
+            font-size: 1.2rem;
+        }
+        
+        .alert {
+            padding: 1.2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+        
+        .login-prompt {
+            background-color: rgba(26, 22, 19, 0.9);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+            border: 1px solid var(--secondary-color);
+        }
+        
+        .login-prompt p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .login-prompt a {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            padding: 0.8rem 2rem;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .login-prompt a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+            text-decoration: none;
+        }
